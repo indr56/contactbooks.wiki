@@ -1,11 +1,17 @@
 Welcome to ContactBook Wiki--
 
 Language Used for the Project: JAVA
+
 DEPLOYMENT SERVER: HEROKU
-DATABASE USED: HEROKU POSTGRES
+
+DATABASE USED: HEROKU POSTGRESQL
+
 REQUIREMENTS FOR RUNNING THE PROJECT: REST-API CLIENT (I used ARC(Advanced Rest Client)) 🔗 https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo
+
 LINK_URL FOR HEROKU: https://contactbooks.herokuapp.com
-DATABASE TABLE: Contains 3 fields: Email(Primary_Key),Name,Info(for future uses).
+
+DATABASE TABLE: Contains 3 fields: Email(Primary_Key),Name,Info(for future uses)
+
 Basic Features Of the Contact Book App:
 
 I have developed a basic contactbook app that provides features like Create,Read,Update,Delete(CRUD)
